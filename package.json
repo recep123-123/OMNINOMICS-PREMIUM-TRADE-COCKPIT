@@ -1,0 +1,10 @@
+{
+  "name": "omninomics-v520-cmc-market-context",
+  "version": "5.2.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Static deployment - public output ready"
+  },
+  "dependencies": {},
+  "description": "Omninomics v5.2.0 with Turkish CoinMarketCap context and Top 100 movers display-only layer"
+}
